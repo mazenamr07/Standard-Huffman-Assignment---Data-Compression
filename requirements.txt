@@ -1,0 +1,2 @@
+# No external dependencies required for basic Huffman compression
+# Uses only Python standard library modules
